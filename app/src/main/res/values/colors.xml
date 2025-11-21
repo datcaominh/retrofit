@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="color1">#00FFFF</color> <!-- cyan -->
+    <color name="color2">#32CD32</color> <!-- xanh lá -->
+    <color name="color3">#FF00FF</color> <!-- tím hồng -->
+    <color name="color4">#90EE90</color> <!-- xanh nhạt -->
+    <color name="color5">#1E90FF</color> <!-- xanh dương đậm -->
+    <color name="color6">#FF0000</color> <!-- đỏ -->
+    <color name="color7">#FFFF00</color> <!-- vàng -->
+    <color name="colorHeader">#6A0DAD</color> <!-- tím header -->
+</resources>
